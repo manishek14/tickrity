@@ -1,4 +1,4 @@
-# Abrit — AI-Powered Telegram Ticketing System
+# tickrity — AI-Powered Telegram Ticketing System
 
 A Telegram support bot with an AI assistant (OpenRouter), a NestJS backend and
 PostgreSQL — built for the **Abrit technical trial assignment**
